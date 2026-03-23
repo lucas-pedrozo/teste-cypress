@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Teclado Mecanico",
+    "price": 350,
+    "category": "Perifericos",
+    "createdAt": "2026-03-10T23:36:33.971Z"
+  },
+  {
+    "id": 2,
+    "name": "Mouse",
+    "price": 250.5,
+    "category": "Perifericos",
+    "createdAt": "2026-03-10T23:45:13.497Z"
+  },
+  {
+    "id": 3,
+    "name": "Fone de ouvido",
+    "price": 49.99,
+    "category": "Periferico",
+    "createdAt": "2026-03-10T23:58:00.581Z"
+  }
+]

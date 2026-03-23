@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: #17221d;
+  font-family: "IBM Plex Sans", "Segoe UI", Tahoma, sans-serif;
+  background:
+    radial-gradient(
+      circle at 10% 12%,
+      rgba(250, 216, 130, 0.22),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 85% 8%,
+      rgba(99, 188, 152, 0.23),
+      transparent 38%
+    ),
+    linear-gradient(180deg, #f0f5ea 0%, #f9f7f2 50%, #fefcf8 100%);
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+  color: #122820;
+}
